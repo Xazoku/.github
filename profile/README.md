@@ -21,7 +21,7 @@ Ingin bergabung dengan dunia mekanis kami? Berikut adalah detail server publik/w
 
 * **Status Server:** 🟢 Online
 * **Versi Minecraft:** `1.21.1`
-* **Modpack Resmi:** [KazokuOfficialRepository](https://github.com)
+* **Modpack Resmi:** [KazokuLauncher(InDev)](https://github.com)
 * **Cara Bergabung:** Masuk ke Discord kami dan cek saluran `#server-play` atau `#whitelist`.
 
 <!---
