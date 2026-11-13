@@ -19,7 +19,7 @@ Selamat datang di repositori resmi **Kazoku**! Kami adalah komunitas pencinta Mi
 
 Ingin bergabung dengan dunia mekanis kami? Berikut adalah detail server publik/whitelist kami:
 
-* **Status Server:** 🟢 Online
+* **Status Server:** Offline
 * **Versi Minecraft:** `1.21.1`
 * **Modpack Resmi:** [KazokuLauncher(InDev)](https://github.com)
 * **Cara Bergabung:** Masuk ke Discord kami dan cek saluran `#server-play` atau `#whitelist`.
